@@ -11691,6 +11691,110 @@ PST - ppublish
 SO  - Eur J Pediatr Surg. 2021 Oct;31(5):439-444. doi: 10.1055/s-0040-1716883. Epub 
       2020 Sep 17.
 
+PMID- 43102139
+OWN - NLM
+STAT- Publisher
+LR  - 20261127
+IS  - 0310-057X (Print)
+IS  - 0310-057X (Linking)
+DP  - 2026 Nov 27
+TI  - Intensive care for post-surgical nonagenarian and centenarian patients in 
+      Australia and New Zealand, 2010-2023.
+PG  - 310057X261505899
+LID - 10.1177/0310057X261505899 [doi]
+AB  - Data regarding postoperative intensive care unit admissions for patients older 
+      than 90 years are limited. We determined the incidence of intensive care unit 
+      admission, in-hospital and long-term mortality, and risk factors for hospital 
+      mortality among surgical patients 90 years or older. This registry-based 
+      retrospective cohort study used the Australian and New Zealand Intensive Care 
+      Society Adult Patient Database (2010-2023). A total of 21,195 patients were 
+      admitted with a surgical diagnosis, received active treatment, and had known 
+      hospital mortality. A sub-cohort of 11,474 patients was used for logistic 
+      regression modelling, and 10,459 patients had long-term mortality data. Hospital 
+      mortality decreased from 12.6% in 2010 to 8.6% in 2023. The median long-term 
+      survival was 31.5 months (95% confidence interval 30.5 to 32.6) for 2018-2023 
+      admissions. Among preoperative factors, male sex (odds ratio 1.58; 95% confidence 
+      interval 1.33 to 1.87; P < 0.001) and frailty (odds ratio 1.34 per 1-point 
+      increase in Clinical Frailty Scale score, 95% confidence interval 1.25 to 1.43; 
+      P < 0.001) correlated with elevated mortality. Elective surgery (odds ratio 0.47, 
+      95% confidence interval 0.38 to 0.58; P < 0.001), planned admissions (odds ratio 
+      0.63, 95% confidence interval 0.52 to 0.77; P < 0.001), interventional cardiology 
+      (odds ratio 0.39, 95% confidence interval 0.20 to 0.76; P = 0.006), and 
+      orthopaedic procedures (odds ratio 0.77, 95% confidence interval 0.61 to 0.98; 
+      P=0.033) correlated with diminished hospital mortality. This binational database 
+      study indicated improving mortality outcomes and reasonable long-term survival 
+      among nonagenarian and centenarian surgical intensive care unit patients. These 
+      findings suggest that clinicians are selecting appropriate surgical candidates, 
+      and patient outcomes are improving.
+FAU - Waldman, Boris
+AU  - Waldman B
+AUID- ORCID: 0000-0002-5312-4205
+AD  - Department of Anaesthesia, Austin Health, Melbourne, VIC, Australia.
+FAU - Weinberg, Laurence
+AU  - Weinberg L
+AUID- ORCID: 0000-0001-7403-7680
+AD  - Department of Anaesthesia, Austin Health, Melbourne, VIC, Australia.
+AD  - Department of Critical Care, The University of Melbourne, Melbourne, VIC, 
+      Australia.
+FAU - Raykateeraroj, Nattaya
+AU  - Raykateeraroj N
+AD  - Department of Anesthesiology, Faculty of Medicine, Siriraj Hospital, Mahidol 
+      University, Bangkok, Thailand.
+FAU - Serpa Neto, Ary
+AU  - Serpa Neto A
+AD  - Department of Intensive Care, Austin Health, Melbourne, VIC, Australia.
+AD  - Department of Epidemiology and Preventive Medicine, Monash University, Melbourne, 
+      VIC, Australia.
+AD  - Australian and New Zealand Intensive Care Research Centre, Monash University, 
+      Melbourne, VIC, Australia.
+FAU - Hinton, Jake
+AU  - Hinton J
+AD  - Department of Anaesthesia, Austin Health, Melbourne, VIC, Australia.
+FAU - Suh, Je Min
+AU  - Suh JM
+AD  - Department of Anaesthesia, Austin Health, Melbourne, VIC, Australia.
+FAU - Petterlin, Luca
+AU  - Petterlin L
+AD  - Department of Anaesthesia, Austin Health, Melbourne, VIC, Australia.
+FAU - Pilcher, David
+AU  - Pilcher D
+AUID- ORCID: 0000-0002-8939-7985
+AD  - Australian and New Zealand Intensive Care Research Centre, Monash University, 
+      Melbourne, VIC, Australia.
+AD  - Department of Intensive Care, The Alfred Hospital, Melbourne, VIC, Australia.
+AD  - Australian and New Zealand Intensive Care Society (ANZICS), Centre for Outcome 
+      and Resource Evaluation, Melbourne, VIC, Australia.
+FAU - Lee, Dong-Kyu
+AU  - Lee DK
+AUID- ORCID: 0000-0002-4068-2363
+AD  - Department of Anesthesiology and Pain Medicine, Dongguk University Ilsan 
+      Hospital, Goyang, South Korea.
+LA  - eng
+PT  - Journal Article
+DEP - 20261127
+PL  - United States
+TA  - Anaesth Intensive Care
+JT  - Anaesthesia and intensive care
+JID - 0342017
+SB  - IM
+OTO - NOTNLM
+OT  - Nonagenarians
+OT  - hospital mortality
+OT  - intensive care
+OT  - length of stay
+OT  - prognosis
+OT  - surgery
+EDAT- 2026/11/27 11:30
+MHDA- 2026/11/27 11:30
+CRDT- 2026/11/27 07:43
+PHST- 2026/11/27 11:30 [medline]
+PHST- 2026/11/27 11:30 [pubmed]
+PHST- 2026/11/27 07:43 [entrez]
+AID - 10.1177/0310057X261505899 [doi]
+PST - aheadofprint
+SO  - Anaesth Intensive Care. 2026 Nov 27:310057X261505899. doi: 
+      10.1177/0310057X261505899.
+
 PMID- 43048558
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -12005,13 +12109,18 @@ SO  - Anesth Analg. 2026 Nov 2. doi: 10.1213/ANE.0000000000008385.
 
 PMID- 42970124
 OWN - NLM
-STAT- Publisher
-LR  - 20261102
+STAT- MEDLINE
+DCOM- 20261123
+LR  - 20261125
 IS  - 1432-1238 (Electronic)
+IS  - 0342-4642 (Print)
 IS  - 0342-4642 (Linking)
-DP  - 2026 Nov 2
+VI  - 52
+IP  - 11
+DP  - 2026 Nov
 TI  - Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a 
       Bayesian systematic review and meta-analysis of randomised controlled trials.
+PG  - 2352-2364
 LID - 10.1007/s00134-026-08602-3 [doi]
 AB  - PURPOSE: To evaluate the effects of sodium bicarbonate therapy on mortality and 
       renal outcomes in critically ill adults with metabolic acidosis. METHODS: We 
@@ -12093,13 +12202,23 @@ AD  - Department of Critical Care Medicine, Hospital Israelita Albert Einstein, 
       Paulo, Brazil. ary.serpaneto@monash.edu.
 LA  - eng
 PT  - Journal Article
+PT  - Meta-Analysis
 PT  - Systematic Review
 DEP - 20261102
 PL  - United States
 TA  - Intensive Care Med
 JT  - Intensive care medicine
 JID - 7704851
+RN  - 8MDF5V39QO (Sodium Bicarbonate)
 SB  - IM
+MH  - *Sodium Bicarbonate/therapeutic use/pharmacology
+MH  - Humans
+MH  - Critical Illness/therapy/mortality
+MH  - *Acidosis/drug therapy/mortality
+MH  - Randomized Controlled Trials as Topic
+MH  - Bayes Theorem
+MH  - Renal Replacement Therapy
+PMC - PMC13793128
 OTO - NOTNLM
 OT  - Bayesian meta-analysis
 OT  - Critical illness
@@ -12119,17 +12238,21 @@ COIS- Declarations. Conflict of interest: Three authors were investigators on
       Editor-in-Chief of Intensive Care Medicine. He has not taken part in the review 
       or selection process of this article.
 EDAT- 2026/11/02 17:30
-MHDA- 2026/11/02 17:30
+MHDA- 2026/11/23 17:32
+PMCR- 2026/11/02
 CRDT- 2026/11/02 11:16
 PHST- 2026/06/12 00:00 [received]
 PHST- 2026/08/19 00:00 [accepted]
-PHST- 2026/11/02 17:30 [medline]
+PHST- 2026/11/23 17:32 [medline]
 PHST- 2026/11/02 17:30 [pubmed]
 PHST- 2026/11/02 11:16 [entrez]
+PHST- 2026/11/02 00:00 [pmc-release]
 AID - 10.1007/s00134-026-08602-3 [pii]
+AID - 8602 [pii]
 AID - 10.1007/s00134-026-08602-3 [doi]
-PST - aheadofprint
-SO  - Intensive Care Med. 2026 Nov 2. doi: 10.1007/s00134-026-08602-3.
+PST - ppublish
+SO  - Intensive Care Med. 2026 Nov;52(11):2352-2364. doi: 10.1007/s00134-026-08602-3. 
+      Epub 2026 Nov 2.
 
 PMID- 42957538
 OWN - NLM
@@ -12245,7 +12368,7 @@ PMID- 42954139
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20261029
-LR  - 20261029
+LR  - 20261126
 IS  - 1530-6860 (Electronic)
 IS  - 0892-6638 (Linking)
 VI  - 40
@@ -12348,7 +12471,10 @@ AD  - Department of Immunology, Harvard Medical School, Boston, Massachusetts, U
 AD  - Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA.
 LA  - eng
 GR  - R21HD109119/HD/NICHD NIH HHS/United States
+GR  - R01 NS148440/NS/NINDS NIH HHS/United States
+GR  - R01 HL139712/HL/NHLBI NIH HHS/United States
 GR  - R01HL139712/HL/NHLBI NIH HHS/United States
+GR  - R01 HL146670/HL/NHLBI NIH HHS/United States
 PT  - Journal Article
 PL  - United States
 TA  - FASEB J
@@ -17777,7 +17903,7 @@ SO  - BMC Geriatr. 2026 Mar 30;26(1):652. doi: 10.1186/s12877-026-07408-8.
 PMID- 41910955
 OWN - NLM
 STAT- In-Process
-LR  - 20260817
+LR  - 20261124
 IS  - 1526-7598 (Electronic)
 IS  - 0003-2999 (Linking)
 VI  - 143
@@ -17854,6 +17980,7 @@ AD  - Critical Care and Perioperative Population Health Research (CAPER) Program
       University Medical Center, Duke University, Durham, North Carolina.
 AD  - Departments of Anesthesiology.
 LA  - eng
+GR  - R01 NS130832/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20260330
 PL  - United States
@@ -24308,6 +24435,7 @@ PST - ppublish
 SO  - Ann Med. 2025 Dec;57(1):2539306. doi: 10.1080/07853890.2025.2539306. Epub 2025 
       Aug 7.
 
+
 PMID- 40763077
 OWN - NLM
 STAT- MEDLINE
@@ -24389,7 +24517,6 @@ AID - 10.1213/ANE.0000000000007682 [doi]
 PST - ppublish
 SO  - Anesth Analg. 2026 Feb 1;142(2):312-325. doi: 10.1213/ANE.0000000000007682. Epub 
       2025 Aug 5.
-
 
 PMID- 40712554
 OWN - NLM
@@ -47192,6 +47319,7 @@ PST - ppublish
 SO  - J Magn Reson. 2024 May;362:107685. doi: 10.1016/j.jmr.2024.107685. Epub 2024 Apr 
       17.
 
+
 PMID- 38061293
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -47286,7 +47414,6 @@ AID - 10.1016/j.jmr.2023.107602 [doi]
 PST - ppublish
 SO  - J Magn Reson. 2024 Jan;358:107602. doi: 10.1016/j.jmr.2023.107602. Epub 2023 Dec 
       6.
-
 
 PMID- 35713444
 OWN - NLM
