@@ -3867,7 +3867,7 @@ PMID- 39419619
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20241017
-LR  - 20260127
+LR  - 20261203
 IS  - 2044-6055 (Electronic)
 IS  - 2044-6055 (Linking)
 VI  - 14
@@ -11691,6 +11691,128 @@ PST - ppublish
 SO  - Eur J Pediatr Surg. 2021 Oct;31(5):439-444. doi: 10.1055/s-0040-1716883. Epub 
       2020 Sep 17.
 
+PMID- 43143087
+OWN - NLM
+STAT- Publisher
+LR  - 20261205
+IS  - 1873-4529 (Electronic)
+IS  - 0952-8180 (Linking)
+VI  - 117
+DP  - 2026 Dec 5
+TI  - Attrition rates and predictors of resident departure in United States 
+      anesthesiology residency programs: a national retrospective cohort study, 
+      2014-2023.
+PG  - 112404
+LID - S0952-8180(26)00283-7 [pii]
+LID - 10.1016/j.jclinane.2026.112404 [doi]
+AB  - BACKGROUND: Resident attrition contributes to workforce shortages, financial 
+      losses, and disruptions in clinical training. National data specific to 
+      anesthesiology residency remain limited. We evaluated demographic and 
+      training-related predictors of attrition and temporal trends among anesthesiology 
+      residents in the United States (U.S.) from 2014 to 2023. METHODS: We performed a 
+      retrospective national cohort study using customized AMA Graduate Medical 
+      Education Census data. Attrition was defined as withdrawal, dismissal, or 
+      transfer to another specialty or program. Multivariable logistic regression 
+      evaluated associations between resident characteristics and attrition, reported 
+      as odds ratios (ORs) with 95% confidence intervals (CIs). Temporal trends were 
+      assessed using Joinpoint regression. Sensitivity analyses stratified the model by 
+      the 2019 attrition inflection point and by the 2017 ACGME duty-hour revision. 
+      RESULTS: Of 17,596 anesthesiology residents, 337 (1.9%) experienced attrition. 
+      Older age was strongly associated with attrition: residents aged >/=36 had a 4.96% 
+      attrition rate (OR 3.25, 95% CI [2.30, 4.58]; p < 0.001), and those aged 31-36 
+      had a 2.65% rate (OR 1.69 [1.29, 2.22]; p < 0.001). Non-Hispanic Black or African 
+      American (2.89%; OR 1.68 [1.15, 2.45]; p = 0.01) and Hispanic or Latino residents 
+      (2.66%; OR 1.54 [1.08, 2.21]; p = 0.02) had significantly higher attrition 
+      compared to Non-Hispanic White residents (1.74%). Residents who completed a 
+      preliminary internship had the highest attrition of any subgroup (6.25%; OR 3.48 
+      [1.92, 6.31]; p < 0.001). D.O. graduates had lower attrition than M.D. graduates 
+      (1.27% vs. 2.01%; OR 0.63 [0.44, 0.89]; p = 0.01). Joinpoint regression 
+      identified a significant increase in attrition from 2015 to 2019 (Annual 
+      Percentage Change [APC] 4.5% [0.1, 12.5]; p < 0.05) followed by a significant 
+      decline from 2019 to 2022 (APC -14.5% [-23.1, -8.7]; p < 0.001). Sensitivity 
+      analyses stratified by the 2019 attrition inflection point and by the 2017 ACGME 
+      duty-hour revision showed that the associations with age, race/ethnicity, 
+      preliminary program type, and DO status remained largely consistent over time. 
+      CONCLUSIONS: Anesthesiology residency attrition disproportionately affects 
+      underrepresented racial/ethnic trainees, older residents, and residents who 
+      completed a preliminary internship. Targeted interventions focusing on 
+      mentorship, transition support, and wellness may improve retention and sustain 
+      the anesthesiology workforce.
+CI  - Copyright (c) 2026 Elsevier Inc. All rights reserved.
+FAU - Kan, Chin Fung Kelvin
+AU  - Kan CFK
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Droge, Lorenz
+AU  - Droge L
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA; University Clinic for Anaesthesiology, 
+      Intensive Care, Emergency Medicine, and Pain Therapy, Carl von Ossietzky 
+      Universitat Oldenburg and Klinikum Oldenburg AoR, Oldenburg 26133, Germany.
+FAU - Binda, Dhanesh D
+AU  - Binda DD
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA. Electronic address: dbinda@montefiore.org.
+FAU - Cher, Jonathan A Y
+AU  - Cher JAY
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Durmus, Hiwa Z
+AU  - Durmus HZ
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Khandaker, Rafi
+AU  - Khandaker R
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Wongtangman, Karuna
+AU  - Wongtangman K
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Tam, Christopher
+AU  - Tam C
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Eikermann, Matthias
+AU  - Eikermann M
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA.
+FAU - Karaye, Ibraheem M
+AU  - Karaye IM
+AD  - Department of Anesthesiology, Montefiore Medical Center, Albert Einstein College 
+      of Medicine, Bronx, NY 10467, USA; Department of Population Health, Hofstra 
+      University, Hempstead, NY 11543, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20261205
+PL  - United States
+TA  - J Clin Anesth
+JT  - Journal of clinical anesthesia
+JID - 8812166
+SB  - IM
+OTO - NOTNLM
+OT  - Anesthesiology
+OT  - Graduate medical education
+OT  - Residency training
+OT  - Resident attrition
+OT  - Workforce diversity
+COIS- Declaration of competing interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2026/12/06 00:00
+MHDA- 2026/12/06 00:00
+CRDT- 2026/12/05 18:13
+PHST- 2026/07/25 00:00 [received]
+PHST- 2026/09/16 00:00 [revised]
+PHST- 2026/12/02 00:00 [accepted]
+PHST- 2026/12/06 00:00 [medline]
+PHST- 2026/12/06 00:00 [pubmed]
+PHST- 2026/12/05 18:13 [entrez]
+AID - S0952-8180(26)00283-7 [pii]
+AID - 10.1016/j.jclinane.2026.112404 [doi]
+PST - aheadofprint
+SO  - J Clin Anesth. 2026 Dec 5;117:112404. doi: 10.1016/j.jclinane.2026.112404.
+
 PMID- 43102139
 OWN - NLM
 STAT- Publisher
@@ -12368,7 +12490,7 @@ PMID- 42954139
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20261029
-LR  - 20261126
+LR  - 20261202
 IS  - 1530-6860 (Electronic)
 IS  - 0892-6638 (Linking)
 VI  - 40
@@ -12470,11 +12592,10 @@ AD  - Department of Anaesthesia, Harvard Medical School, Boston, Massachusetts, 
 AD  - Department of Immunology, Harvard Medical School, Boston, Massachusetts, USA.
 AD  - Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA.
 LA  - eng
-GR  - R21HD109119/HD/NICHD NIH HHS/United States
-GR  - R01 NS148440/NS/NINDS NIH HHS/United States
 GR  - R01 HL139712/HL/NHLBI NIH HHS/United States
-GR  - R01HL139712/HL/NHLBI NIH HHS/United States
 GR  - R01 HL146670/HL/NHLBI NIH HHS/United States
+GR  - R01HL139712/HL/NHLBI NIH HHS/United States
+GR  - R21HD109119/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PL  - United States
 TA  - FASEB J
@@ -15252,7 +15373,7 @@ PMID- 42425556
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260710
-LR  - 20260813
+LR  - 20261202
 IS  - 2044-6055 (Electronic)
 IS  - 2044-6055 (Linking)
 VI  - 16
@@ -17903,7 +18024,7 @@ SO  - BMC Geriatr. 2026 Mar 30;26(1):652. doi: 10.1186/s12877-026-07408-8.
 PMID- 41910955
 OWN - NLM
 STAT- In-Process
-LR  - 20261124
+LR  - 20261202
 IS  - 1526-7598 (Electronic)
 IS  - 0003-2999 (Linking)
 VI  - 143
@@ -17981,6 +18102,7 @@ AD  - Critical Care and Perioperative Population Health Research (CAPER) Program
 AD  - Departments of Anesthesiology.
 LA  - eng
 GR  - R01 NS130832/NS/NINDS NIH HHS/United States
+GR  - U24 NS100680/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20260330
 PL  - United States
@@ -24325,6 +24447,7 @@ AID - 10.1186/s13054-025-05611-4 [doi]
 PST - epublish
 SO  - Crit Care. 2025 Aug 20;29(1):370. doi: 10.1186/s13054-025-05611-4.
 
+
 PMID- 40771172
 OWN - NLM
 STAT- MEDLINE
@@ -24434,7 +24557,6 @@ AID - 10.1080/07853890.2025.2539306 [doi]
 PST - ppublish
 SO  - Ann Med. 2025 Dec;57(1):2539306. doi: 10.1080/07853890.2025.2539306. Epub 2025 
       Aug 7.
-
 
 PMID- 40763077
 OWN - NLM
@@ -26423,40 +26545,17 @@ SO  - BJS Open. 2025 May 7;9(3):zraf057. doi: 10.1093/bjsopen/zraf057.
 
 PMID- 40404192
 OWN - NLM
-STAT- Publisher
-LR  - 20250522
+STAT- In-Process
+LR  - 20261204
 IS  - 1532-8651 (Electronic)
 IS  - 1098-7339 (Linking)
-DP  - 2025 May 22
+VI  - 51
+IP  - 12
+DP  - 2026 Dec 4
 TI  - Ultrasound-guided proximal intercostal block for cervicothoracic sympathetic 
       blockade: a proof-of-concept cadaveric study.
-LID - rapm-2025-106546 [pii]
+PG  - 1467-1474
 LID - 10.1136/rapm-2025-106546 [doi]
-AB  - BACKGROUND: The ultrasound-guided proximal intercostal block (PICB) is a regional 
-      anesthesia technique used for thoracic surgeries and sympathetic blockade in 
-      refractory ventricular arrhythmias. However, the anatomical extent of injectate 
-      spread to specific targets when PICB is performed at the upper thoracic levels 
-      has not been studied comprehensively. This cadaveric study aims to evaluate the 
-      spread of moderate-volume injections at the upper thoracic level, focusing on the 
-      cervicothoracic sympathetic chain and proposing possible mechanisms of the PICB 
-      effects in patients with refractory ventricular arrhythmias. METHODS: Seven PICBs 
-      were performed in five soft-embalmed cadavers. Radiographic contrast mixed with 
-      methylene blue was injected at the proximal segment of the first intercostal 
-      space (ICS-1). Fluoroscopy and dissection were performed to examine the injectate 
-      spread. RESULTS: In the six successful PICBs, both fluoroscopy and dissection 
-      revealed injectate spread within the ipsilateral ICS-1 (T1-2) with direct 
-      anteromedial fascial spread and consistent coverage of the upper thoracic and/or 
-      inferior cervical sympathetic chain in all specimens. Injectate spread to the 
-      adjacent paravertebral space was observed in 67% of specimens by fluoroscopy (2-6 
-      segments) and 83% by dissection (1-4 segments). Limited spread to the epidural 
-      space was observed in 33% of specimens by fluoroscopy (2-5 segments) and 67% by 
-      dissection (2-6 segments). CONCLUSIONS: Ultrasound-guided PICB at PICS-1 produced 
-      consistent injectate spread to the adjacent cervicothoracic sympathetic chain in 
-      all specimens. The inconsistent paravertebral and epidural spread suggests that 
-      direct interfascial spread to the sympathetic chain is likely to be the main 
-      mechanism of sympathetic block for refractory ventricular arrhythmia.
-CI  - (c) American Society of Regional Anesthesia & Pain Medicine 2025. No commercial 
-      re-use. See rights and permissions. Published by BMJ Group.
 FAU - Vlassakov, Kamen
 AU  - Vlassakov K
 AUID- ORCID: 0000-0002-7704-3709
@@ -26499,7 +26598,7 @@ AD  - Department of Anesthesiology, Yueyang Hospital of Integrated Traditional C
       Shanghai, China licaixia1979@163.com.
 LA  - eng
 PT  - Journal Article
-DEP - 20250522
+DEP - 20261204
 PL  - England
 TA  - Reg Anesth Pain Med
 JT  - Regional anesthesia and pain medicine
@@ -26515,13 +26614,13 @@ MHDA- 2025/05/23 00:27
 CRDT- 2025/05/22 20:52
 PHST- 2025/02/19 00:00 [received]
 PHST- 2025/04/28 00:00 [accepted]
-PHST- 2025/05/23 00:27 [medline]
 PHST- 2025/05/23 00:27 [pubmed]
+PHST- 2025/05/23 00:27 [medline]
 PHST- 2025/05/22 20:52 [entrez]
 AID - rapm-2025-106546 [pii]
 AID - 10.1136/rapm-2025-106546 [doi]
-PST - aheadofprint
-SO  - Reg Anesth Pain Med. 2025 May 22:rapm-2025-106546. doi: 10.1136/rapm-2025-106546.
+PST - epublish
+SO  - Reg Anesth Pain Med. 2026 Dec 4;51(12):1467-1474. doi: 10.1136/rapm-2025-106546.
 
 PMID- 40332490
 OWN - NLM
@@ -28515,7 +28614,7 @@ SO  - PLoS One. 2025 Jan 30;20(1):e0314861. doi: 10.1371/journal.pone.0314861.
 PMID- 39860563
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250130
+LR  - 20261202
 IS  - 2077-0383 (Print)
 IS  - 2077-0383 (Electronic)
 IS  - 2077-0383 (Linking)
@@ -28598,6 +28697,7 @@ AD  - Departments of Anesthesiology, Duke University, Durham, NC 27708, USA.
 LA  - eng
 GR  - K23 NS109274/NS/NINDS NIH HHS/United States
 GR  - R01 NS130832/NS/NINDS NIH HHS/United States
+GR  - U24 NS100680/NS/NINDS NIH HHS/United States
 GR  - K23NS109274, R01NS130832 - Krishnamoorthy/GF/NIH HHS/United States
 PT  - Journal Article
 PT  - Review
@@ -30474,7 +30574,7 @@ PMID- 39179854
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20241115
-LR  - 20261101
+LR  - 20261203
 IS  - 1546-170X (Electronic)
 IS  - 1078-8956 (Linking)
 VI  - 30
@@ -47239,6 +47339,7 @@ AID - 10.1002/deo2.70107 [doi]
 PST - epublish
 SO  - DEN Open. 2025 May 19;6(1):e70107. doi: 10.1002/deo2.70107. eCollection 2026 Apr.
 
+
 PMID- 38636265
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -47318,7 +47419,6 @@ AID - 10.1016/j.jmr.2024.107685 [doi]
 PST - ppublish
 SO  - J Magn Reson. 2024 May;362:107685. doi: 10.1016/j.jmr.2024.107685. Epub 2024 Apr 
       17.
-
 
 PMID- 38061293
 OWN - NLM
