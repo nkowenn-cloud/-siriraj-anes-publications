@@ -11691,6 +11691,103 @@ PST - ppublish
 SO  - Eur J Pediatr Surg. 2021 Oct;31(5):439-444. doi: 10.1055/s-0040-1716883. Epub 
       2020 Sep 17.
 
+PMID- 43161568
+OWN - NLM
+STAT- Publisher
+LR  - 20261209
+IS  - 0310-057X (Print)
+IS  - 0310-057X (Linking)
+DP  - 2026 Dec 9
+TI  - Acid-base disturbances and mortality in nonagenarian and centenarian patients 
+      admitted to intensive care units.
+PG  - 310057X261512383
+LID - 10.1177/0310057X261512383 [doi]
+AB  - Acid-base derangements are associated with adverse outcomes in critical illness, 
+      but their prognostic significance in nonagenarians and centenarians is poorly 
+      characterised. We conducted a binational retrospective cohort study of patients 
+      aged 90 years or older admitted to intensive care units (ICUs) in the Australian 
+      and New Zealand Intensive Care Society Adult Patient Database between 2009 and 
+      2024, with a recorded arterial pH. Recorded arterial pH was classified as normal 
+      (7.35-7.45), acidaemia (<7.35) or alkalaemia (>7.45). Acidaemia and alkalaemia 
+      were each subclassified as mild, moderate or severe. The primary outcomes were 
+      ICU, hospital and 6-month mortality; secondary outcomes included organ support, 
+      length of stay and discharge destination. Entropy balancing was used to minimise 
+      confounding by measured covariates. Of 11,414 hospital episodes, 59.8% had normal 
+      pH, 28.4% acidaemia and 11.8% alkalaemia. ICU mortality was 3.1% with normal pH 
+      and 6.6%, 17.0% and 51.0% with mild, moderate and severe acidaemia (adjusted odds 
+      ratios 1.57, 3.90 and 13.90). Hospital mortality rose from 9.8% with normal pH to 
+      16.0%, 28.4% and 64.4% with mild, moderate and severe acidaemia (adjusted odds 
+      ratios 1.48, 2.34 and 4.69), with higher 6-month mortality in moderate and severe 
+      acidaemia (adjusted odds ratios 1.60 and 4.49) and greater need for inotropes or 
+      vasopressors, ventilation and renal replacement therapy. Among episodes with 
+      acidaemia, classification as inadequately compensated was associated with higher 
+      adjusted odds of hospital death (1.94, 95% confidence interval (CI) 1.68-2.25). 
+      Alkalaemia was associated with higher hospital mortality (adjusted odds ratios 
+      1.49-2.11), and at 6 months this persisted for mild and moderate alkalaemia 
+      (1.37, 95% CI 1.16-1.63, and 1.78, 95% CI 1.17-2.71). In very old ICU patients, 
+      recorded arterial pH and compensatory adequacy were associated with mortality. 
+      Their incremental prognostic value requires further evaluation.
+FAU - Ker, Chin Jin
+AU  - Ker CJ
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+FAU - Hinton, Jake V
+AU  - Hinton JV
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+AD  - Department of Critical Care, University of Melbourne, Parkville, VIC, Australia.
+FAU - Raykateeraroj, Nattaya
+AU  - Raykateeraroj N
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+AD  - Department of Anesthesiology, Faculty of Medicine Siriraj Hospital, Mahidol 
+      University, Bangkok, Thailand.
+FAU - Suh, Je Min
+AU  - Suh JM
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+FAU - Moncrieff, Thomas W
+AU  - Moncrieff TW
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+FAU - Wang, Bernice
+AU  - Wang B
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+FAU - Pilcher, David
+AU  - Pilcher D
+AUID- ORCID: 0000-0002-8939-7985
+AD  - Department of Intensive Care, The Alfred Hospital, Melbourne, VIC, Australia.
+FAU - Lee, Dong-Kyu
+AU  - Lee DK
+AUID- ORCID: 0000-0002-4068-2363
+AD  - Department of Anesthesiology and Pain Medicine, Dongguk University Ilsan 
+      Hospital, Goyang-si, Republic of Korea.
+FAU - Weinberg, Laurence
+AU  - Weinberg L
+AUID- ORCID: 0000-0001-7403-7680
+AD  - Department of Anaesthesia, Austin Health, Heidelberg, VIC, Australia.
+AD  - Department of Critical Care, University of Melbourne, Parkville, VIC, Australia.
+LA  - eng
+PT  - Journal Article
+DEP - 20261209
+PL  - United States
+TA  - Anaesth Intensive Care
+JT  - Anaesthesia and intensive care
+JID - 0342017
+SB  - IM
+OTO - NOTNLM
+OT  - Acid-base equilibrium
+OT  - centenarians
+OT  - hospital mortality
+OT  - intensive care
+OT  - nonagenarians
+OT  - prognosis
+EDAT- 2026/12/10 05:36
+MHDA- 2026/12/10 05:36
+CRDT- 2026/12/09 23:28
+PHST- 2026/12/10 05:36 [medline]
+PHST- 2026/12/10 05:36 [pubmed]
+PHST- 2026/12/09 23:28 [entrez]
+AID - 10.1177/0310057X261512383 [doi]
+PST - aheadofprint
+SO  - Anaesth Intensive Care. 2026 Dec 9:310057X261512383. doi: 
+      10.1177/0310057X261512383.
+
 PMID- 43143087
 OWN - NLM
 STAT- Publisher
@@ -13748,12 +13845,12 @@ SO  - Curr Opin Anaesthesiol. 2026 Dec 1;39(6):747-753. doi:
 
 PMID- 42660066
 OWN - NLM
-STAT- Publisher
-LR  - 20260827
+STAT- In-Process
+LR  - 20261212
 IS  - 1557-8615 (Electronic)
 IS  - 0883-9441 (Linking)
 VI  - 97
-DP  - 2026 Aug 27
+DP  - 2027 Feb
 TI  - The effect of augmented protein intake on nitrogen balance: A nested cohort study 
       of the TARGET protein trial.
 PG  - 155706
@@ -13956,13 +14053,14 @@ CRDT- 2026/08/27 18:11
 PHST- 2026/06/06 00:00 [received]
 PHST- 2026/07/28 00:00 [revised]
 PHST- 2026/08/05 00:00 [accepted]
-PHST- 2026/08/28 11:40 [medline]
 PHST- 2026/08/28 11:40 [pubmed]
+PHST- 2026/08/28 11:40 [medline]
 PHST- 2026/08/27 18:11 [entrez]
 AID - S0883-9441(26)00284-4 [pii]
 AID - 10.1016/j.jcrc.2026.155706 [doi]
-PST - aheadofprint
-SO  - J Crit Care. 2026 Aug 27;97:155706. doi: 10.1016/j.jcrc.2026.155706.
+PST - ppublish
+SO  - J Crit Care. 2027 Feb;97:155706. doi: 10.1016/j.jcrc.2026.155706. Epub 2026 Aug 
+      27.
 
 PMID- 42635865
 OWN - NLM
@@ -24365,6 +24463,7 @@ AID - 10.1097/SLA.0000000000006914 [doi]
 PST - aheadofprint
 SO  - Ann Surg. 2025 Aug 25. doi: 10.1097/SLA.0000000000006914.
 
+
 PMID- 40836344
 OWN - NLM
 STAT- In-Process
@@ -24446,7 +24545,6 @@ AID - 5611 [pii]
 AID - 10.1186/s13054-025-05611-4 [doi]
 PST - epublish
 SO  - Crit Care. 2025 Aug 20;29(1):370. doi: 10.1186/s13054-025-05611-4.
-
 
 PMID- 40771172
 OWN - NLM
@@ -47253,6 +47351,7 @@ PST - epublish
 SO  - Ther Clin Risk Manag. 2025 Sep 26;21:1395-1408. doi: 10.2147/TCRM.S541750. 
       eCollection 2025.
 
+
 PMID- 40391303
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -47338,7 +47437,6 @@ AID - DEO270107 [pii]
 AID - 10.1002/deo2.70107 [doi]
 PST - epublish
 SO  - DEN Open. 2025 May 19;6(1):e70107. doi: 10.1002/deo2.70107. eCollection 2026 Apr.
-
 
 PMID- 38636265
 OWN - NLM
